@@ -48,11 +48,13 @@ alias lgit='lazygit'
 alias cat='bat'
 alias vi='nvim'
 alias ls='eza --icons=always --color=always --group-directories-first'
-alias blenderUpdate='cd blender && git stash && make update && git stash pop && ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install && exit'
-alias debugCompile='ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install'
-alias normalCompile='ninja -C ~/build_linux_normal && ninja -C ~/build_linux_normal install'
-alias DebugCompile='debugCompile && exit'
-alias NormalCompile='normalCompile && exit'
+alias bpull='cd ~/blender && git stash && make update && git stash pop '
+alias Bpull='cd ~/blender && git stash && make update && git stash pop && exit'
+alias BUpdate='bpull && ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install && exit'
+alias dcompile='ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install'
+alias nCompile='ninja -C ~/build_linux_normal && ninja -C ~/build_linux_normal install'
+alias DCompile='dCompile && exit'
+alias NCompile='nCompile && exit'
 
 # custom Functions
 install(){
