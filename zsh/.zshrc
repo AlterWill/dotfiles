@@ -6,7 +6,6 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 # Keybindings
-bindkey -v
 bindkey '^p' history-search-backward
 bindkey '^n' history-search-forward
 
@@ -49,11 +48,11 @@ alias cat='bat'
 alias vi='nvim'
 alias ls='eza --icons=always --color=always --group-directories-first'
 alias bpull='cd ~/blender && git stash && make update && git stash pop '
-alias Bpull='cd ~/blender && git stash && make update && git stash pop && exit'
+alias BPull='cd ~/blender && git stash && make update && git stash pop && exit'
 alias BUpdate='bpull && ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install && exit'
 alias dcompile='ninja -C ~/debug_build_linux && ninja -C ~/debug_build_linux install'
 alias nCompile='ninja -C ~/build_linux_normal && ninja -C ~/build_linux_normal install'
-alias DCompile='dCompile && exit'
+alias DCompile='dcompile && exit'
 alias NCompile='nCompile && exit'
 
 # custom Functions
