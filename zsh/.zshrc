@@ -64,6 +64,10 @@ delete(){
   sudo dnf remove "$@" && dFirefox && exit
 }
 
+mcd(){
+  mkdir "$1" && cd "$1"
+}
+
 # enable OSC 7 for opening the terminal in same directory
 chpwd() {
   print -Pn "\e]7;file://%m$PWD\e\\"
